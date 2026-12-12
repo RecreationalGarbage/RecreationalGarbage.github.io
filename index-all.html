@@ -349,6 +349,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Types the entry's key without pressing Enter or waiting for the piece. Returns false and leaves the menu open when no row matches; falls back to Piece.menuKey() when the menu could not be read. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#CIVITAS_ILLA_FORTIS">CIVITAS_ILLA_FORTIS</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Civitas illa Fortis. Object ID: 52570. Tile: (1654, 3135, 0). Members only: true. Wilderness: false.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/tabs/Tabs.html#close(org.dreambot.api.methods.tabs.Tab)">close(org.dreambot.api.methods.tabs.Tab)</a></span> - Static method in class org.dreambot.api.methods.tabs.<a href="org/dreambot/api/methods/tabs/Tabs.html" title="class in org.dreambot.api.methods.tabs">Tabs</a></dt>
 <dd>
 <div class="block">Closes the specified tab. XPE Method.</div>
@@ -361,6 +365,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Closes House Options. Returns true if the panel was already closed. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#collect()">collect()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Only inside (FAILED otherwise). Asks Death and takes what he lists. Does not leave. Time limit: 90 s. Use retrieve() or manage the Death's Door solver yourself between individual calls. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/quest/book/PaidQuest.html#CRAB_QUEST">CRAB_QUEST</a></span> - Enum constant in enum org.dreambot.api.methods.quest.book.<a href="org/dreambot/api/methods/quest/book/PaidQuest.html" title="enum in org.dreambot.api.methods.quest.book">PaidQuest</a></dt>
 <dd>
 <div class="block">Crab Quest</div>
@@ -371,6 +379,26 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h2 class="title">D</h2>
 <dl>
+<dt><a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death"><span class="typeNameLink">DeathsOffice</span></a> - Class in <a href="com/xpe/client/api/death/package-summary.html">com.xpe.client.api.death</a></dt>
+<dd>
+<div class="block">Enter Death's Office, recover items, and leave, either in one call or as individual steps. All outer methods are static.</div>
+</dd>
+<dt><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death"><span class="typeNameLink">DeathsOffice.Entrance</span></a> - Enum in <a href="com/xpe/client/api/death/package-summary.html">com.xpe.client.api.death</a></dt>
+<dd>
+<div class="block">The eight Death's Office entrances and their locations.</div>
+</dd>
+<dt><a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death"><span class="typeNameLink">DeathsOffice.Result</span></a> - Enum in <a href="com/xpe/client/api/death/package-summary.html">com.xpe.client.api.death</a></dt>
+<dd>
+<div class="block">Outcome of a collection or full visit. A full visit can return FAILED after collecting items if the player could not leave; check lastDetail() and call leave() if needed.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#deathTile()">deathTile()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Where the grave was made. The game may keep it after the grave has gone, so ask exists() first. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#describe()">describe()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">One line for a log: the timer, the tile, varbit 10464, and the last grave line. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Rooms.html#describe()">describe()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Rooms.html" title="class in org.dreambot.api.methods.construction">Rooms</a></dt>
 <dd>
 <div class="block">Describes the room names in the open menu on one line. XPE method.</div>
@@ -382,6 +410,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#describeOptions()">describeOptions()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
 <div class="block">Describes the visible House Options rows for troubleshooting. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#diedAt()">diedAt()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Returns the timestamp in milliseconds since the epoch, or 0 if not seen, for the game message: "Oh dear, you are dead!" XPE method.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Rooms.html#doorway()">doorway()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Rooms.html" title="class in org.dreambot.api.methods.construction">Rooms</a></dt>
 <dd>
@@ -397,6 +429,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h2 class="title">E</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#EDGEVILLE">EDGEVILLE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Edgeville. Object ID: 39547. Tile: (3096, 3475, 0). Members only: false. Wilderness: false.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#enter()">enter()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Walks to the nearest entrance and goes in. Returns true at once when already inside. Time limit: 3 min. Use retrieve() or manage the Death's Door solver yourself between individual calls. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#enter()">enter()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
 <div class="block">Uses Build mode on an outside portal within 20 tiles, or Inside on a Teleport to house tablet. Returns true if the character enters a house within 8 seconds. XPE method.</div>
@@ -404,6 +444,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/BuildMenu.html#entries()">entries()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/BuildMenu.html" title="class in org.dreambot.api.methods.construction">BuildMenu</a></dt>
 <dd>
 <div class="block">Gets the text for each row from components 4 through 34, with tags removed. Returns an empty list if nothing can be read. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#exists()">exists()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">A grave of the player's is up: its timer has ticks left. XPE method.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#exitPortal()">exitPortal()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
@@ -415,9 +459,21 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h2 class="title">F</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#FAILED">FAILED</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Anything else: did not get in, did not get out, nothing moved, the bank PIN pad stayed up, out of time, not logged in. Try again a few times, then stop.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#FALADOR">FALADOR</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Falador. Object ID: 39548. Tile: (2964, 3331, 0). Members only: true. Wilderness: false.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/quest/book/PaidQuest.html#FALLEN_FROM_GRACE">FALLEN_FROM_GRACE</a></span> - Enum constant in enum org.dreambot.api.methods.quest.book.<a href="org/dreambot/api/methods/quest/book/PaidQuest.html" title="enum in org.dreambot.api.methods.quest.book">PaidQuest</a></dt>
 <dd>
 <div class="block">Fallen From Grace</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#FEROX_ENCLAVE">FEROX_ENCLAVE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Ferox Enclave. Object ID: 39637. Tile: (3127, 3630, 0). Members only: false. Wilderness: true.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Servant.html#fetch(java.lang.String,int)">fetch(String, int)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Servant.html" title="class in org.dreambot.api.methods.construction">Servant</a></dt>
 <dd>
@@ -471,6 +527,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Checks the building-mode setting for the next visit using varbit 14670. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#isInside()">isInside()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Logged in and in Death's Office: its map region (12633), also as the region an instance was copied from, or Death himself or the office's exit portal loaded. The office has not been an instance since the 3 November 2026 update; these anchors hold either way. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#isInside()">isInside()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
 <div class="block">Checks that the character is inside a player-owned house instance. XPE method.</div>
@@ -509,19 +569,43 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Gets the row's own key, 0 if the menu could be read but has no matching row, or -1 if it could not be read. Explicit keys take priority; otherwise, use sorted six-digit codes when present on all rows, or the one-based row position. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#KOUREND_CASTLE">KOUREND_CASTLE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Kourend Castle. Object ID: 42344. Tile: (1622, 3663, 0). Members only: true. Wilderness: false.</div>
+</dd>
 </dl>
 <a id="I:L">
 <!--   -->
 </a>
 <h2 class="title">L</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#lastDetail()">lastDetail()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Why: the game's line, the counts, or what went wrong. "" before the first. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#lastLine()">lastLine()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">The last of these lines, tags stripped. "" when none. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#lastResult()">lastResult()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">What the last retrieve() or collect() came to. null before the first. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Rooms.html#leadsToEmptyPlot(org.dreambot.api.methods.map.Tile)">leadsToEmptyPlot(org.dreambot.api.methods.map.Tile)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Rooms.html" title="class in org.dreambot.api.methods.construction">Rooms</a></dt>
 <dd>
 <div class="block">Checks that the plot faced by this door has no door hotspot of its own. The menu decides whether construction is allowed when a corner hotspot cannot be judged. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#leave()">leave()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Leaves by the portal, with up to 3 clicks. Returns true at once when not inside. Time limit: 60 s. Use retrieve() or manage the Death's Door solver yourself between individual calls. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#leave()">leave()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
 <div class="block">Uses Enter on an exit portal within 8 tiles without walking. Returns true if the character leaves the house within 6 seconds. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#LUMBRIDGE">LUMBRIDGE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Lumbridge. Object ID: 38426. Tile: (3238, 3194, 0). Members only: false. Wilderness: false.</div>
 </dd>
 </dl>
 <a id="I:M">
@@ -529,6 +613,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h2 class="title">M</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#members()">members()</a></span> - Static method in enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Returns true if the entrance requires a members world. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#movedToDeathAt()">movedToDeathAt()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Returns the timestamp in milliseconds since the epoch, or 0 if not seen, for the game message: "Some items have been moved to Death's Office from your gravestone." or "Your gravestone has expired. Items held there can now be reclaimed at Death's Office, accessed from near the respawn points." XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/quest/book/FreeQuest.html#MUDFOOTS_BIG_ADVENTURE">MUDFOOTS_BIG_ADVENTURE</a></span> - Enum constant in enum org.dreambot.api.methods.quest.book.<a href="org/dreambot/api/methods/quest/book/FreeQuest.html" title="enum in org.dreambot.api.methods.quest.book">FreeQuest</a></dt>
 <dd>
 <div class="block">Mudfoot's Big Adventure</div>
@@ -547,9 +639,25 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Gets the nearer of the loaded butler and demon butler. XPE method.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#nearestEntrance()">nearestEntrance()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">The nearest entrance in a straight line from the player. Ask it while logged in: logged out, the player's tile reads (-1, -1, 0), and the entrance nearest that is answered (Lumbridge on a free world), not null. null only when the game client is not up. Members-only entrances count only on members worlds. Ferox Enclave counts only within 40 tiles. Underground tiles are measured from the surface above them. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Servant.html#nearestKind()">nearestKind()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Servant.html" title="class in org.dreambot.api.methods.construction">Servant</a></dt>
 <dd>
 <div class="block">Gets the kind of the nearest loaded butler or demon butler, or NONE if neither is loaded. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#NOT_AVAILABLE">NOT_AVAILABLE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Death keeps nothing for this account: an Ultimate Ironman, or a Hardcore world. Stop.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#NOT_ENOUGH_COINS">NOT_ENOUGH_COINS</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Death refused: not enough coins in the coffer, bank and inventory. Stop, or put coins in the bank and try again.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#NOTHING_TO_COLLECT">NOTHING_TO_COLLECT</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Death listed nothing, or said he holds nothing. Carry on.</div>
 </dd>
 </dl>
 <a id="I:O">
@@ -560,6 +668,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Piece.html#OAK_CHAIR">OAK_CHAIR</a></span> - enum org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Piece.html" title="class in org.dreambot.api.methods.construction">Piece</a></dt>
 <dd>
 <div class="block">Level 19; built in the parlour with two oak planks.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#objectId()">objectId()</a></span> - Static method in enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Returns the entrance object ID. XPE method.</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#openOptions()">openOptions()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
@@ -583,6 +695,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Level 1; costs 1,000 coins and is built through a ground-floor door.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#PARTIAL">PARTIAL</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Some items are still listed after Take-All: there was no room, or the list only shrank. Death keeps the rest. Keep the death task going after the portal. Wear what came back; with fewer free slots than stacksLeft(), bank first; then call retrieve() again.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Servant.html#pay()">pay()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Servant.html" title="class in org.dreambot.api.methods.construction">Servant</a></dt>
 <dd>
 <div class="block">Pays the servant's wage: 5,000 coins for a butler or 10,000 coins for a demon butler. XPE method.</div>
@@ -595,6 +711,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">Training furniture: crude wooden chair, wooden bookcase, wooden larder, oak chair, oak dining table, oak larder, teak table, mahogany table, teak garden bench, oak dungeon door and gnome bench. XPE enum.</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#place()">place()</a></span> - Static method in enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Returns the name of the entrance location. XPE method.</div>
+</dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Rooms.html#place(int)">place(int)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Rooms.html" title="class in org.dreambot.api.methods.construction">Rooms</a></dt>
 <dd>
 <div class="block">Builds the ghost room, rotating it up to four quarter turns if needed. Pass the coin count from before the ghost appeared. Returns BUILT if the coins were spent, CHOSEN if Build was selected without spending coins, or NOT_BUILT otherwise. XPE method.</div>
@@ -606,6 +726,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Rooms.html#plotOrigin(int,int)">plotOrigin(int, int)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Rooms.html" title="class in org.dreambot.api.methods.construction">Rooms</a></dt>
 <dd>
 <div class="block">Gets the origin coordinates of the plot faced by the door tile. Returns null for a room corner or interior tile. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#PRIFDDINAS">PRIFDDINAS</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Prifddinas. Object ID: 39535. Tile: (3256, 6118, 0). Members only: true. Wilderness: false.</div>
 </dd>
 </dl>
 <a id="I:R">
@@ -620,6 +744,22 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Furniture.html#remove(org.dreambot.api.wrappers.interactive.GameObject)">remove(org.dreambot.api.wrappers.interactive.GameObject)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Furniture.html" title="class in org.dreambot.api.methods.construction">Furniture</a></dt>
 <dd>
 <div class="block">Removes the piece and confirms Yes. If Yes is absent, logs the choices without clicking another option. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#retrievalServiceLineAt()">retrievalServiceLineAt()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Returns the timestamp in milliseconds since the epoch, or 0 if not seen, for the game message: "You have items stored in an item retrieval service. Please visit the last location you died. If you die again before retrieving them, they will be lost." (at login) XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#retrieve(long)">retrieve(long)</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Enters (unless already inside), collects, then leaves. Blocks. Call from the script loop only. The minimum time limit is 30 seconds. Exiting may add about 30 seconds beyond the limit. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#retrieve()">retrieve()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">retrieve(long) with a 4-minute limit. Call from the script loop, not paint, message callbacks or listeners. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#RETRIEVED">RETRIEVED</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Death's list was emptied: the items are in the inventory or equipment, or in the bank after Bank-All (602). This is also the answer when the list read empty but items arrived during the visit. Wear the gear and carry on (after Bank-All, take it from the bank first).</div>
 </dd>
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#ringBell()">ringBell()</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
@@ -643,6 +783,14 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 </a>
 <h2 class="title">S</h2>
 <dl>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#secondsLeft()">secondsLeft()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">ticksLeft() at 0.6 s a tick. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#SEERS_VILLAGE">SEERS_VILLAGE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Seers' Village. Object ID: 39546. Tile: (2715, 3466, 0). Members only: true. Wilderness: false.</div>
+</dd>
 <dt><a href="org/dreambot/api/methods/construction/Servant.html" title="class in org.dreambot.api.methods.construction"><span class="typeNameLink">Servant</span></a> - Class in <a href="org/dreambot/api/methods/construction/package-summary.html">org.dreambot.api.methods.construction</a></dt>
 <dd>
 <div class="block">Calls a player-owned house servant, exchanges notes, fetches items from the bank and pays wages. XPE class.</div>
@@ -654,6 +802,10 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/House.html#setBuildingModeDefault(boolean)">setBuildingModeDefault(boolean)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/House.html" title="class in org.dreambot.api.methods.construction">House</a></dt>
 <dd>
 <div class="block">Changes the default building mode for the next visit. Settings can be opened from outside the house. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.html#stacksLeft()">stacksLeft()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.html" title="class in com.xpe.client.api.death">DeathsOffice</a></dt>
+<dd>
+<div class="block">Item stacks still listed when the last take ended: 0 once everything came, more after PARTIAL, -1 when not known. Each stack wants a free inventory slot. XPE method.</div>
 </dd>
 </dl>
 <a id="I:T">
@@ -685,6 +837,22 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dd>
 <div class="block">The Writing's on the Wall</div>
 </dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#ticksLeft()">ticksLeft()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Game ticks the grave has left. 0 when there is none, or when not logged in. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#tile()">tile()</a></span> - Static method in enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Returns the entrance tile. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#track()">track()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Starts listening, once. Every method here calls it. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Result.html#TUTORIAL_NOT_DONE">TUTORIAL_NOT_DONE</a></span> - enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Result.html" title="class in com.xpe.client.api.death">DeathsOffice.Result</a></dt>
+<dd>
+<div class="block">Death's first-death talk is under way, and the player is left inside for the client's Death's Door solver. Wait until isInside() is false, then call retrieve(). Do not call it again while the talk is on.</div>
+</dd>
 </dl>
 <a id="I:U">
 <!--   -->
@@ -694,6 +862,18 @@ $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
 <dt><span class="memberNameLink"><a href="org/dreambot/api/methods/construction/Servant.html#unnote(java.lang.String,int)">unnote(String, int)</a></span> - Static method in class org.dreambot.api.methods.construction.<a href="org/dreambot/api/methods/construction/Servant.html" title="class in org.dreambot.api.methods.construction">Servant</a></dt>
 <dd>
 <div class="block">Uses a noted stack on the servant, confirms and enters the amount. Returns true when the noted count decreases. Refuses an offer to bank the notes. XPE method.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/DeathsOffice.Entrance.html#wilderness()">wilderness()</a></span> - Static method in enum com.xpe.client.api.death.<a href="com/xpe/client/api/death/DeathsOffice.Entrance.html" title="class in com.xpe.client.api.death">DeathsOffice.Entrance</a></dt>
+<dd>
+<div class="block">Returns true if the entrance is in the Wilderness. XPE method.</div>
+</dd>
+<dt><a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death"><span class="typeNameLink">Gravestone</span></a> - Class in <a href="com/xpe/client/api/death/package-summary.html">com.xpe.client.api.death</a></dt>
+<dd>
+<div class="block">Read the player's gravestone state and the times at which related game messages were received. All methods are static.</div>
+</dd>
+<dt><span class="memberNameLink"><a href="com/xpe/client/api/death/Gravestone.html#graveLineAt()">graveLineAt()</a></span> - Static method in class com.xpe.client.api.death.<a href="com/xpe/client/api/death/Gravestone.html" title="class in com.xpe.client.api.death">Gravestone</a></dt>
+<dd>
+<div class="block">Returns the timestamp in milliseconds since the epoch, or 0 if not seen, for the game message: "Some of your dropped items are being held in a gravestone, near where you died." or "Some of your items have been added to your previous gravestone." XPE method.</div>
 </dd>
 </dl>
 <a href="#I:A">A</a>&nbsp;<a href="#I:B">B</a>&nbsp;<a href="#I:C">C</a>&nbsp;<a href="#I:D">D</a>&nbsp;<a href="#I:E">E</a>&nbsp;<a href="#I:F">F</a>&nbsp;<a href="#I:G">G</a>&nbsp;<a href="#I:H">H</a>&nbsp;<a href="#I:I">I</a>&nbsp;<a href="#I:J">J</a>&nbsp;<a href="#I:K">K</a>&nbsp;<a href="#I:L">L</a>&nbsp;<a href="#I:M">M</a>&nbsp;<a href="#I:N">N</a>&nbsp;<a href="#I:O">O</a>&nbsp;<a href="#I:P">P</a>&nbsp;<a href="#I:Q">Q</a>&nbsp;<a href="#I:R">R</a>&nbsp;<a href="#I:S">S</a>&nbsp;<a href="#I:T">T</a>&nbsp;<a href="#I:U">U</a>&nbsp;<a href="#I:V">V</a>&nbsp;<a href="#I:W">W</a>&nbsp;<a href="#I:X">X</a>&nbsp;<a href="#I:Y">Y</a>&nbsp;<a href="#I:Z">Z</a>&nbsp;<br><a href="allclasses-index.html">All&nbsp;Classes</a>&nbsp;<a href="allpackages-index.html">All&nbsp;Packages</a></div>
