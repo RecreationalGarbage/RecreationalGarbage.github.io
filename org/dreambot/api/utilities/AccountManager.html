@@ -46,7 +46,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9,"i8":9,"i9":9,"i10":9,"i11":9,"i12":9,"i13":9,"i14":9,"i15":9,"i16":9,"i17":9,"i18":9,"i19":9,"i20":9,"i21":9};
+var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9,"i8":9,"i9":9,"i10":9,"i11":9,"i12":9,"i13":9,"i14":9,"i15":9,"i16":9,"i17":9,"i18":9,"i19":9,"i20":9,"i21":9,"i22":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -304,33 +304,40 @@ extends java.lang.Object</pre>
 </tr>
 <tr id="i14" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
-<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isBanned(java.lang.String)">isBanned</a></span>&#8203;(java.lang.String&nbsp;nickname)</code></th>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isBanned()">isBanned</a></span>()</code></th>
 <td class="colLast">
-<div class="block">Checks if the account matching the given nickname is set to banned</div>
+<div class="block">Returns true if the actively selected account is banned. XPE Method.</div>
 </td>
 </tr>
 <tr id="i15" class="rowColor">
+<td class="colFirst"><code>static boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isBanned(java.lang.String)">isBanned</a></span>&#8203;(java.lang.String&nbsp;name)</code></th>
+<td class="colLast">
+<div class="block">Returns true if the specified account is banned, accepts both nickname and account name, not case sensitive. XPE Method.</div>
+</td>
+</tr>
+<tr id="i16" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#isLegacyAccount()">isLegacyAccount</a></span>()</code></th>
 <td class="colLast">
 <div class="block">Checks if the current account is a legacy account</div>
 </td>
 </tr>
-<tr id="i16" class="altColor">
+<tr id="i17" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setAccount(java.lang.String)">setAccount</a></span>&#8203;(java.lang.String&nbsp;nickname)</code></th>
 <td class="colLast">
 <div class="block">Sets the currently selected account based on nickname</div>
 </td>
 </tr>
-<tr id="i17" class="rowColor">
+<tr id="i18" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setPin(java.lang.String)">setPin</a></span>&#8203;(java.lang.String&nbsp;pin)</code></th>
 <td class="colLast">
 <div class="block">Sets the current account's bank pin</div>
 </td>
 </tr>
-<tr id="i18" class="altColor">
+<tr id="i19" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateAccount(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)">updateAccount</a></span>&#8203;(java.lang.String&nbsp;nickname,
              java.lang.String&nbsp;username,
@@ -342,7 +349,7 @@ extends java.lang.Object</pre>
  be added</div>
 </td>
 </tr>
-<tr id="i19" class="rowColor">
+<tr id="i20" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateAccount(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean)">updateAccount</a></span>&#8203;(java.lang.String&nbsp;nickname,
              java.lang.String&nbsp;username,
@@ -355,7 +362,7 @@ extends java.lang.Object</pre>
  be added</div>
 </td>
 </tr>
-<tr id="i20" class="altColor">
+<tr id="i21" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateAccount(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String)">updateAccount</a></span>&#8203;(java.lang.String&nbsp;nickname,
              java.lang.String&nbsp;username,
@@ -367,7 +374,7 @@ extends java.lang.Object</pre>
              java.lang.String&nbsp;sessionID)</code></th>
 <td class="colLast">&nbsp;</td>
 </tr>
-<tr id="i21" class="rowColor">
+<tr id="i22" class="altColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#updateBanStatus(java.lang.String,boolean)">updateBanStatus</a></span>&#8203;(java.lang.String&nbsp;nickname,
                boolean&nbsp;banned)</code></th>
@@ -747,17 +754,27 @@ extends java.lang.Object</pre>
 </dl>
 </li>
 </ul>
+<a id="isBanned()">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>isBanned</h4>
+<pre class="methodSignature">public static&nbsp;boolean&nbsp;isBanned()</pre>
+<div class="block">Returns true if the actively selected account is banned. XPE Method.</div>
+</li>
+</ul>
 <a id="isBanned(java.lang.String)">
 <!--   -->
 </a>
 <ul class="blockList">
 <li class="blockList">
 <h4>isBanned</h4>
-<pre class="methodSignature">public static&nbsp;boolean&nbsp;isBanned&#8203;(java.lang.String&nbsp;nickname)</pre>
-<div class="block">Checks if the account matching the given nickname is set to banned</div>
+<pre class="methodSignature">public static&nbsp;boolean&nbsp;isBanned&#8203;(java.lang.String&nbsp;name)</pre>
+<div class="block">Returns true if the specified account is banned, accepts both nickname and account name, not case sensitive. XPE Method.</div>
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>nickname</code> - nickname to check account for, case-insensitive</dd>
+<dd><code>name</code> - account nickname or login name, case-insensitive</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>true if found and banned, else false</dd>
 </dl>
