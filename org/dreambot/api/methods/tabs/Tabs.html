@@ -9,6 +9,7 @@
 <meta name="keywords" content="isOpen()">
 <meta name="keywords" content="getOpen()">
 <meta name="keywords" content="open()">
+<meta name="keywords" content="close()">
 <meta name="keywords" content="openWithFKey()">
 <meta name="keywords" content="openWithMouse()">
 <meta name="keywords" content="isDisabled()">
@@ -36,7 +37,7 @@
     catch(err) {
     }
 //-->
-var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9};
+var data = {"i0":9,"i1":9,"i2":9,"i3":9,"i4":9,"i5":9,"i6":9,"i7":9,"i8":9};
 var tabs = {65535:["t0","All Methods"],1:["t1","Static Methods"],8:["t4","Concrete Methods"]};
 var altColor = "altColor";
 var rowColor = "rowColor";
@@ -199,19 +200,26 @@ extends java.lang.Object</pre>
 </tr>
 <tr id="i5" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
+<th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#close(org.dreambot.api.methods.tabs.Tab)">close</a></span>&#8203;(<a href="Tab.html" title="enum in org.dreambot.api.methods.tabs">Tab</a>&nbsp;tab)</code></th>
+<td class="colLast">
+<div class="block">Closes the specified tab. XPE Method.</div>
+</td>
+</tr>
+<tr id="i6" class="altColor">
+<td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#openWithFKey(org.dreambot.api.methods.tabs.Tab)">openWithFKey</a></span>&#8203;(@NonNull <a href="Tab.html" title="enum in org.dreambot.api.methods.tabs">Tab</a>&nbsp;tab)</code></th>
 <td class="colLast">
 <div class="block">Opens the tab using F keys.</div>
 </td>
 </tr>
-<tr id="i6" class="altColor">
+<tr id="i7" class="rowColor">
 <td class="colFirst"><code>static boolean</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#openWithMouse(org.dreambot.api.methods.tabs.Tab)">openWithMouse</a></span>&#8203;(@NonNull <a href="Tab.html" title="enum in org.dreambot.api.methods.tabs">Tab</a>&nbsp;tab)</code></th>
 <td class="colLast">
 <div class="block">Opens the tab using the mouse.</div>
 </td>
 </tr>
-<tr id="i7" class="rowColor">
+<tr id="i8" class="altColor">
 <td class="colFirst"><code>static void</code></td>
 <th class="colSecond" scope="row"><code><span class="memberNameLink"><a href="#setShouldUseFKey(java.util.function.Predicate)">setShouldUseFKey</a></span>&#8203;(@Nullable java.util.function.Predicate&lt;<a href="Tab.html" title="enum in org.dreambot.api.methods.tabs">Tab</a>&gt;&nbsp;shouldUseFKey)</code></th>
 <td class="colLast">
@@ -285,6 +293,22 @@ extends java.lang.Object</pre>
 <dd><code>tab</code> - Tab to open</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>True if tab is opened, else False</dd>
+</dl>
+</li>
+</ul>
+<a id="close(org.dreambot.api.methods.tabs.Tab)">
+<!--   -->
+</a>
+<ul class="blockList">
+<li class="blockList">
+<h4>close</h4>
+<pre class="methodSignature">public static&nbsp;boolean&nbsp;close&#8203;(<a href="Tab.html" title="enum in org.dreambot.api.methods.tabs">Tab</a>&nbsp;tab)</pre>
+<div class="block">Closes the specified tab. XPE Method.</div>
+<dl>
+<dt><span class="paramLabel">Parameters:</span></dt>
+<dd><code>tab</code> - Tab to close</dd>
+<dt><span class="returnLabel">Returns:</span></dt>
+<dd>True if the tab is already closed or the click was issued, else False</dd>
 </dl>
 </li>
 </ul>
